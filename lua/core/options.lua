@@ -40,7 +40,11 @@ local options = {
     -- 拆分窗口
     splitright = true,          -- 垂直拆分在右侧
     splitbelow = true,          -- 水平拆分在下方
+
+    
 }
+
+vim.opt.virtualedit = "onemore"
 
 -- 应用选项
 for key, value in pairs(options) do

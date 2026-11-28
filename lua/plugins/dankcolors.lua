@@ -6,36 +6,36 @@ return {
 			require('base16-colorscheme').setup({
 				base00 = '#161311',
 				base01 = '#161311',
-				base02 = '#908986',
-				base03 = '#908986',
-				base04 = '#eae0dc',
-				base05 = '#fffaf8',
-				base06 = '#fffaf8',
-				base07 = '#fffaf8',
-				base08 = '#ffa29f',
-				base09 = '#ffa29f',
-				base0A = '#f5d8cc',
-				base0B = '#b6ffa5',
-				base0C = '#ffefe8',
-				base0D = '#f5d8cc',
-				base0E = '#ffe6db',
-				base0F = '#ffe6db',
+				base02 = '#8f8984',
+				base03 = '#8f8984',
+				base04 = '#e8dfda',
+				base05 = '#fffbf8',
+				base06 = '#fffbf8',
+				base07 = '#fffbf8',
+				base08 = '#ffa39f',
+				base09 = '#ffa39f',
+				base0A = '#f3d8c8',
+				base0B = '#b5ffa5',
+				base0C = '#fff0e7',
+				base0D = '#f3d8c8',
+				base0E = '#ffe8d9',
+				base0F = '#ffe8d9',
 			})
 
 			vim.api.nvim_set_hl(0, 'Visual', {
-				bg = '#908986',
-				fg = '#fffaf8',
+				bg = '#8f8984',
+				fg = '#fffbf8',
 				bold = true
 			})
 			vim.api.nvim_set_hl(0, 'Statusline', {
-				bg = '#f5d8cc',
+				bg = '#f3d8c8',
 				fg = '#161311',
 			})
-			vim.api.nvim_set_hl(0, 'LineNr', { fg = '#908986' })
-			vim.api.nvim_set_hl(0, 'CursorLineNr', { fg = '#ffefe8', bold = true })
+			vim.api.nvim_set_hl(0, 'LineNr', { fg = '#8f8984' })
+			vim.api.nvim_set_hl(0, 'CursorLineNr', { fg = '#fff0e7', bold = true })
 
 			vim.api.nvim_set_hl(0, 'Statement', {
-				fg = '#ffe6db',
+				fg = '#ffe8d9',
 				bold = true
 			})
 			vim.api.nvim_set_hl(0, 'Keyword', { link = 'Statement' })
@@ -43,34 +43,34 @@ return {
 			vim.api.nvim_set_hl(0, 'Conditional', { link = 'Statement' })
 
 			vim.api.nvim_set_hl(0, 'Function', {
-				fg = '#f5d8cc',
+				fg = '#f3d8c8',
 				bold = true
 			})
 			vim.api.nvim_set_hl(0, 'Macro', {
-				fg = '#f5d8cc',
+				fg = '#f3d8c8',
 				italic = true
 			})
 			vim.api.nvim_set_hl(0, '@function.macro', { link = 'Macro' })
 
 			vim.api.nvim_set_hl(0, 'Type', {
-				fg = '#ffefe8',
+				fg = '#fff0e7',
 				bold = true,
 				italic = true
 			})
 			vim.api.nvim_set_hl(0, 'Structure', { link = 'Type' })
 
 			vim.api.nvim_set_hl(0, 'String', {
-				fg = '#b6ffa5',
+				fg = '#b5ffa5',
 				italic = true
 			})
 
-			vim.api.nvim_set_hl(0, 'Operator', { fg = '#eae0dc' })
-			vim.api.nvim_set_hl(0, 'Delimiter', { fg = '#eae0dc' })
+			vim.api.nvim_set_hl(0, 'Operator', { fg = '#e8dfda' })
+			vim.api.nvim_set_hl(0, 'Delimiter', { fg = '#e8dfda' })
 			vim.api.nvim_set_hl(0, '@punctuation.bracket', { link = 'Delimiter' })
 			vim.api.nvim_set_hl(0, '@punctuation.delimiter', { link = 'Delimiter' })
 
 			vim.api.nvim_set_hl(0, 'Comment', {
-				fg = '#908986',
+				fg = '#8f8984',
 				italic = true
 			})
 
